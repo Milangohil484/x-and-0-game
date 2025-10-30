@@ -1,0 +1,41 @@
+s=[]
+def push():
+   element=input("enter the element ")
+   if len(s)>=4:
+      print(" the number is not accepted because the stack is overflow!")
+      return s
+   else:
+      a= s.append(element)
+def pop_element():
+   if len(s)==0:
+      print(" the stack is empty!")
+   else:
+      
+      b=s.pop()
+def Show_top():
+   print(s[-1])
+while True:
+   print("enter 1.push 2.pop 3.show stack  4. top element 5. exit")
+   choice=int (input())
+   if choice==1:
+      push()
+      
+   elif choice==2:
+      pop_element()
+   elif choice==3:
+      print(s)
+   elif choice==4:
+       Show_top()
+   elif choice==5:
+      break
+   else:
+      print("enter correct input !")
+      
+
+
+
+      
+
+      
+      
+   
